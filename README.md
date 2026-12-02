@@ -1,176 +1,137 @@
+<!-- ═══════════════════════ HEADER ═══════════════════════ -->
 <div align="center">
 
- 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0a0a0a,100:0a0a0a&height=20&section=header" />
-
-</div>
-<div align="center">
-
-
-
-
-```
-╔══════════════════════════════════════════════════════════════╗
-║                                                              ║
-║      ██████╗  █████╗ ██╗    ██╗ █████╗ ███╗   ██╗          ║
-║      ██╔══██╗██╔══██╗██║    ██║██╔══██╗████╗  ██║          ║
-║      ██████╔╝███████║██║ █╗ ██║███████║██╔██╗ ██║          ║
-║      ██╔═══╝ ██╔══██║██║███╗██║██╔══██║██║╚██╗██║          ║
-║      ██║     ██║  ██║╚███╔███╔╝██║  ██║██║ ╚████║          ║
-║      ╚═╝     ╚═╝  ╚═╝ ╚══╝╚══╝ ╚═╝  ╚═╝╚═╝  ╚═══╝          ║
-║                                                              ║
-║              P O K H A R E L                                 ║
-╚══════════════════════════════════════════════════════════════╝
-```
-
-</div>
-
-<div align="center">
-
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=800&size=18&duration=2500&pause=600&color=F5A623&center=true&vCenter=true&width=650&lines=%E2%9A%A1+AI+Engineer+in+the+Making;%F0%9F%93%A1+BCA+Student+%40+Tribhuvan+University;%F0%9F%94%A5+Building+at+the+Web+%2B+AI+Intersection;%F0%9F%9A%80+Shipping+Code+Every+Single+Day;%F0%9F%92%A1+Problems+Don%27t+Solve+Themselves" alt="Typing SVG" />
-
-</div>
-
-<br/>
-
-<div align="center">
-
-![Status](https://img.shields.io/badge/STATUS-ACTIVELY%20BUILDING-F5A623?style=for-the-badge&logoColor=black)
-&nbsp;
-![Open](https://img.shields.io/badge/OPEN%20TO-COLLABS%20%26%20INTERNSHIPS-22c55e?style=for-the-badge)
-&nbsp;
-![Views](https://komarev.com/ghpvc/?username=Pawan-sys-hub&color=F5A623&style=for-the-badge&label=PROFILE+HITS)
-
-</div>
-
----
-
-<img src="https://capsule-render.vercel.app/api?type=soft&color=F5A623&height=3&section=header" width="100%"/>
-
-## `> whoami`
-
-```yaml
-name        : Pawan Pokharel
-handle      : @Pawan-sys-hub
-location    : Kathmandu, Nepal 🇳🇵
-university  : Tribhuvan University — BCA
-identity    : AI Engineer (building towards it every day)
-
-current_obsession:
-  - Wiring ML models into real web products
-  - Python · Data Science · Deep Learning fundamentals
-  - Designing interfaces that don't suck
-
-mindset     : "Stay hungry. Ship things. Break stuff. Fix it."
-available   : Yes — for collabs, projects, and opportunities
-```
-
-<img src="https://capsule-render.vercel.app/api?type=soft&color=F5A623&height=3&section=header" width="100%"/>
-
----
-
-## `> skills --list`
-
-### 🤖 &nbsp; AI & DATA SCIENCE
-<p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white"/>
-<img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/>
-</p>
-
-### 🌐 &nbsp; FRONTEND
-<p>
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-<img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white"/>
-</p>
-
-### ⚙️ &nbsp; BACKEND & DATABASES
-<p>
-<img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white"/>
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-<img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white"/>
-</p>
-
-### 🛠 &nbsp; TOOLS & WORKFLOW
-<p>
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white"/>
-<img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white"/>
-<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
-<img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
-</p>
-
-<img src="https://capsule-render.vercel.app/api?type=soft&color=F5A623&height=3&section=header" width="100%"/>
-
----
-
-## `> stats --github`
-
-<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,55:1a1a2e,100:F5A623&height=220&section=header&text=Pawan%20Pokharel&fontSize=58&fontColor=ffffff&fontAlignY=36&desc=AI%20Engineer%20in%20the%20Making%20%E2%80%A2%20Web%20%2B%20ML%20Builder&descSize=18&descAlignY=58&descColor=F5A623&animation=fadeIn" width="100%" alt="header" />
 
 <a href="https://github.com/Pawan-sys-hub">
-  <img src="https://github-readme-stats.vercel.app/api?username=Pawan-sys-hub&show_icons=true&count_private=true&theme=dark&hide_border=true&bg_color=0d1117&title_color=F5A623&icon_color=F5A623&text_color=ffffff&ring_color=F5A623" width="48%" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2800&pause=700&color=F5A623&center=true&vCenter=true&width=620&lines=%E2%9A%A1+Wiring+ML+models+into+real+web+products;%F0%9F%8E%93+BCA+%40+Tribhuvan+University%2C+Nepal;%F0%9F%A7%A0+Python+%C2%B7+Data+Science+%C2%B7+Deep+Learning;%F0%9F%9A%80+Shipping+code+every+single+day" alt="Typing SVG" />
 </a>
+
+<br/>
+
+<img src="https://img.shields.io/badge/STATUS-ACTIVELY%20BUILDING-F5A623?style=flat-square&labelColor=0d1117" alt="status" />
+<img src="https://img.shields.io/badge/OPEN%20TO-COLLABS%20%26%20INTERNSHIPS-22c55e?style=flat-square&labelColor=0d1117" alt="open to" />
+<img src="https://img.shields.io/badge/BASED%20IN-KATHMANDU%2C%20NEPAL-3b82f6?style=flat-square&labelColor=0d1117" alt="location" />
+<img src="https://komarev.com/ghpvc/?username=Pawan-sys-hub&color=F5A623&style=flat-square&label=PROFILE+VIEWS" alt="profile views" />
+
+</div>
+
+<br/>
+
+<!-- ═══════════════════════ ABOUT ═══════════════════════ -->
+## <img src="https://img.shields.io/badge/-%3E%20whoami-0d1117?style=for-the-badge&labelColor=0d1117&color=0d1117" height="28" alt="whoami" />
+
+<table>
+<tr>
+<td width="58%" valign="top">
+
+```python
+class Pawan:
+    def __init__(self):
+        self.name       = "Pawan Pokharel"
+        self.handle     = "@Pawan-sys-hub"
+        self.location   = "Kathmandu, Nepal 🇳🇵"
+        self.education  = "BCA — Tribhuvan University"
+        self.role       = "AI Engineer (in the making)"
+
+    def focus(self):
+        return [
+            "Wiring ML models into real web products",
+            "Python · Data Science · Deep Learning",
+            "Interfaces that don't suck",
+        ]
+
+    def mindset(self):
+        return "Stay hungry. Ship things. Break stuff. Fix it."
+
+me = Pawan()
+me.available_for = ["collabs", "projects", "internships"]
+```
+
+</td>
+<td width="42%" valign="top">
+
+**🔭 Right now**
+- Building web apps with ML under the hood
+- Going deep on Deep Learning fundamentals
+- Polishing UI/UX with React + Tailwind
+
+**🌱 Learning next**
+- PyTorch & model deployment
+- REST APIs for ML (FastAPI)
+- MLOps basics
+
+**🤝 Let's talk about**
+- AI-powered web products
+- Data science projects
+- Internship opportunities
+
+</td>
+</tr>
+</table>
+
+<!-- ═══════════════════════ TECH STACK ═══════════════════════ -->
+## <img src="https://img.shields.io/badge/-%3E%20skills%20--list-0d1117?style=for-the-badge&labelColor=0d1117&color=0d1117" height="28" alt="skills" />
+
+<div align="center">
+
+| | Stack |
+|:--|:--|
+| **🤖 AI & Data** | <img src="https://skillicons.dev/icons?i=py" height="40" alt="Python" /> <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" height="34" alt="NumPy" /> <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" height="34" alt="Pandas" /> <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" height="34" alt="scikit-learn" /> <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" height="34" alt="Jupyter" /> |
+| **🌐 Frontend** | <img src="https://skillicons.dev/icons?i=react,js,html,css,tailwind&theme=dark" height="40" alt="Frontend" /> |
+| **⚙️ Backend & DB** | <img src="https://skillicons.dev/icons?i=php,mysql,dotnet&theme=dark" height="40" alt="Backend" /> |
+| **🛠 Tools** | <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,linux,postman&theme=dark" height="40" alt="Tools" /> |
+
+</div>
+
+<!-- ═══════════════════════ STATS (generated by GitHub Actions) ═══════════════════════ -->
+## <img src="https://img.shields.io/badge/-%3E%20stats%20--github-0d1117?style=for-the-badge&labelColor=0d1117&color=0d1117" height="28" alt="stats" />
+
+<div align="center">
+
+<!-- These cards are generated daily by .github/workflows/profile-cards.yml, so they never hit public rate limits -->
+<img src="./profile-summary-card-output/github_dark/0-profile-details.svg" width="100%" alt="Profile details & contribution graph" />
+
+<img src="./profile-summary-card-output/github_dark/3-stats.svg" width="49%" alt="GitHub stats" />
+<img src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" width="49%" alt="Most committed languages" />
+
+<img src="./profile-summary-card-output/github_dark/1-repos-per-language.svg" width="49%" alt="Repos per language" />
+
+<br/><br/>
+
 <a href="https://github.com/Pawan-sys-hub">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pawan-sys-hub&layout=compact&theme=dark&hide_border=true&bg_color=0d1117&title_color=F5A623&text_color=ffffff&langs_count=8" width="39%" />
+  <img src="https://streak-stats.demolab.com?user=Pawan-sys-hub&theme=dark&hide_border=true&background=0D1117&ring=F5A623&fire=F5A623&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=F5A623&sideLabels=F5A623&dates=8B949E&stroke=30363D" width="80%" alt="GitHub streak" />
 </a>
 
 </div>
 
-<br/>
+<!-- ═══════════════════════ SNAKE ═══════════════════════ -->
+## <img src="https://img.shields.io/badge/-%3E%20contributions%20--animate-0d1117?style=for-the-badge&labelColor=0d1117&color=0d1117" height="28" alt="contributions" />
 
 <div align="center">
 
-<a href="https://git.io/streak-stats">
-  <img src="https://streak-stats.demolab.com?user=Pawan-sys-hub&theme=dark&hide_border=true&background=0D1117&ring=F5A623&fire=F5A623&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=F5A623&sideLabels=F5A623&dates=888888&stroke=F5A623" width="60%" />
-</a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Pawan-sys-hub/Pawan-sys-hub/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Pawan-sys-hub/Pawan-sys-hub/output/github-snake.svg" />
+  <img src="https://raw.githubusercontent.com/Pawan-sys-hub/Pawan-sys-hub/output/github-snake-dark.svg" alt="Snake eating my contribution graph" width="100%" />
+</picture>
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=soft&color=F5A623&height=3&section=header" width="100%"/>
-
-
-## `> activity --graph`
+<!-- ═══════════════════════ CONNECT ═══════════════════════ -->
+## <img src="https://img.shields.io/badge/-%3E%20connect%20--social-0d1117?style=for-the-badge&labelColor=0d1117&color=0d1117" height="28" alt="connect" />
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Pawan-sys-hub&bg_color=0d1117&color=F5A623&line=F5A623&point=ffffff&area=true&area_color=F5A62320&hide_border=true&custom_title=Pawan's%20Contribution%20Graph" width="95%" />
+<a href="https://github.com/Pawan-sys-hub"><img src="https://img.shields.io/badge/GitHub-Pawan--sys--hub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://www.linkedin.com/in/YOUR-LINKEDIN-ID"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:YOUR-EMAIL@example.com"><img src="https://img.shields.io/badge/Email-Say%20Hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=soft&color=F5A623&height=3&section=header" width="100%"/>
-
----
-
-## `> connect --social`
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-@Pawan--sys--hub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Pawan-sys-hub)
-&nbsp;
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/)
-&nbsp;
-[![Email](https://img.shields.io/badge/Email-Hit%20Me%20Up-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:)
-
-</div>
-
-<br/>
-
-<div align="center">
+<br/><br/>
 
 > *"The grind is invisible until suddenly it's not."*
 
 </div>
 
-<br/>
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0a,50:1a1a1a,100:F5A623&height=140&section=footer&text=Keep+Building.+Keep+Shipping.&fontSize=20&fontColor=F5A623&fontAlignY=70&animation=fadeIn" />
-
-</div>
+<!-- ═══════════════════════ FOOTER ═══════════════════════ -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F5A623,45:1a1a2e,100:0d1117&height=130&section=footer&text=Keep%20Building.%20Keep%20Shipping.&fontSize=22&fontColor=F5A623&fontAlignY=72&animation=fadeIn" width="100%" alt="footer" />
