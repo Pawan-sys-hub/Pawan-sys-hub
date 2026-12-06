@@ -88,9 +88,6 @@ Most days you'll find me in a Jupyter notebook, in a React component, or debuggi
 
 <br/><br/>
 
-<!-- Contribution heatmap in brand orange -->
-<img src="https://ghchart.rshah.org/F5A623/Pawan-sys-hub" width="100%" alt="Contribution heatmap" />
-
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:F5A623,100:0d1117&height=2&section=header" width="100%" alt="divider" />
