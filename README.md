@@ -1,6 +1,5 @@
 <div align="center">
 
-
 <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,50:161b22,100:F5A623&height=260&section=header&text=PAWAN%20POKHAREL&fontSize=64&fontColor=F5A623&fontAlignY=40&desc=AI%20Engineer%20in%20the%20Making%20%C2%B7%20Kathmandu%2C%20Nepal&descSize=18&descAlignY=62&descColor=ffffff&animation=twinkling&stroke=F5A623&strokeWidth=1" width="100%" alt="Pawan Pokharel" />
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=3000&pause=800&color=F5A623&center=true&vCenter=true&width=700&lines=Turning+ML+models+into+real+web+products;Python+%7C+Data+Science+%7C+Deep+Learning;React+%2B+Tailwind+on+the+front%2C+AI+underneath;BCA+%40+Tribhuvan+University;Ship+it.+Break+it.+Fix+it.+Repeat." alt="typing intro" />
